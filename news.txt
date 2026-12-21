@@ -8,7 +8,7 @@
 &fLes premiers accès au serveur sont lancés. Passe sur le Discord pour récupérer ta place et remonter les bugs.
 
 ^^^
-![](https://raw.githubusercontent.com/TON_PSEUDO/elytra-news/main/banniere_beta.png)
+![](https://raw.githubusercontent.com/MaxKoDev/elytra_news/refs/heads/main/banniere.jpeg)
 ^^^
 
 &b⚡ Nouveautés de la semaine
