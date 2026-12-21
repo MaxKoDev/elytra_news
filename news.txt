@@ -1,16 +1,19 @@
-# §bACTUS ELYTRA
-
-§6★ [21/12] Bêta privée ouverte !
-§fLes premiers accès à Elytra sont lancés. Passe sur le Discord pour récupérer ta place + remonter les bugs (une récompense exclusive est prévue pour les bêta-testeurs à l'ouverture).
-
----
-
-§b⚡ Ce qui est déjà dispo
-§7- Lobby principal + premiers tests en jeu
-§7- Cross-play actif (PC, téléphone et console)
-§7- Boutique web bientôt ouverte avec liaison /link
+^^^
+# %#66EEFF%ACTUS ELYTRA%#%
+^^^
 
 ---
 
-§6★ Prochaine étape : Saison 1
-§7La date d'ouverture publique arrive très vite. Les votes pour les prochains ajouts se passent sur le Discord.
+&6★ [21/12] Bêta privée ouverte !
+&fLes premiers accès au serveur sont lancés. Passe sur le Discord pour récupérer ta place et remonter les bugs.
+
+^^^
+![](https://raw.githubusercontent.com/TON_PSEUDO/elytra-news/main/banniere_beta.png)
+^^^
+
+&b⚡ Nouveautés de la semaine
++ Serveur Fonctionnel
++ Cross-play actif (PC, mobile et console)
+~ Boutique web en préparation avec liaison /link
+
+[Rejoindre le Discord](https://discord.gg/PcUk2zAanm)
