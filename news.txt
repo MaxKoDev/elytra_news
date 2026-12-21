@@ -1,15 +1,11 @@
 ^^^
-# %#66EEFF%ACTUS ELYTRA%#%
+![](https://raw.githubusercontent.com/MaxKoDev/elytra_news/refs/heads/main/banniere.jpeg)
 ^^^
 
 ---
 
 &6★ [21/12] Bêta privée ouverte !
 &fLes premiers accès au serveur sont lancés. Passe sur le Discord pour récupérer ta place et remonter les bugs.
-
-^^^
-![](https://raw.githubusercontent.com/MaxKoDev/elytra_news/refs/heads/main/banniere.jpeg)
-^^^
 
 &b⚡ Nouveautés de la semaine
 + Serveur Fonctionnel
